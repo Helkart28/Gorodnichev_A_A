@@ -24,9 +24,9 @@ elif c1 < c2:
 else:
     print('Гипотенузы равны')
 
-    #Задание 2
     
-    def sort_word(word):
+#Задание 2
+def sort_word(word):
     letters = list(word)
     letters.sort()
     return ''.join(letters)
